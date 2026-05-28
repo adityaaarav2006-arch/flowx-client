@@ -486,7 +486,7 @@ export default function ExpenseTracker(){
     amount:      t.amount,
     category:    t.category,
     description: t.description,
-    date:        `${thisYear}-${String(thisMonth+1).padStart(2,"0")}-01`,
+    date: `${thisYear}-${String(thisMonth+1).padStart(2,"0")}-${t.date.split("-")[2]}`,
     isRecurring: true,
   }))).then(results => {
     const newTxns = results.map(r => r.data.data);
